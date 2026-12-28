@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF0E2E5C</color>
+    <color name="brand_secondary">#FF5DA9FF</color>
+    <color name="splash_surface">#FF07121F</color>
+    <color name="splash_overlay_top">#1407121F</color>
+    <color name="splash_overlay_bottom">#D907121F</color>
+    <color name="home_background">#FFF4F7FB</color>
+    <color name="home_card">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

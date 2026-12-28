@@ -1,0 +1,13 @@
+.gradle/
+**/build/
+local.properties
+.env*
+*.jks
+*.pfx
+*.key
+*.pem
+*.apk
+*.db
+*.sql
+*.log
+wp-config.php

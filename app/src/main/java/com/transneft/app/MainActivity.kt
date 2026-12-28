@@ -1,0 +1,39 @@
+package com.transneft.app
+
+import android.Manifest
+import android.os.Build
+import android.os.Bundle
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.SystemBarStyle
+import androidx.core.graphics.toColorInt
+import com.transneft.app.app.TransneftApp
+import com.transneft.app.core.designsystem.theme.TransneftTheme
+import dagger.hilt.android.AndroidEntryPoint
+
+@AndroidEntryPoint
+class MainActivity : ComponentActivity() {
+    private val notificationPermissionLauncher = registerForActivityResult(
+        ActivityResultContracts.RequestPermission()
+    ) {
+        // Android stores the user's choice; notification delivery checks permission before showing.
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            notificationPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+        }
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark("#111111".toColorInt())
+        )
+
+        setContent {
+            TransneftTheme {
+                TransneftApp()
+            }
+        }
+    }
+}

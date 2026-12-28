@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Transneft</string>
+    <string name="splash_loading">Загрузка приложения</string>
+    <string name="home_portal_title">Внутренний портал</string>
+    <string name="home_news">Новости</string>
+    <string name="home_activity">Деятельность</string>
+    <string name="home_about">О нас</string>
+    <string name="home_profile">Профиль</string>
+</resources>
